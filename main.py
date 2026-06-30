@@ -1,3 +1,6 @@
+# Nome: Lucas de Oliveira Fratus
+# RA: 134698
+
 import argparse
 from pathlib import Path
 
